@@ -1,5 +1,5 @@
 
-# Groups
+## Groups
 * Equipe 1 - Producteur Afrique (@jhtr)
 * Equipe 2 - Transformateur Nestle (@AlexandreMARTY)
 * Equipe 3 - Distributeur Leclerc (@MarcSuteau)
