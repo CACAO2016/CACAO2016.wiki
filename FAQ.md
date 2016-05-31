@@ -33,8 +33,9 @@ R: Quand vous avez une nouvelle version que vous pensez acceptable il faut me no
 R: Les etapes detaillées pour resynchroniser avec le master:
 
 1. "team/remote/fetch from..." verifier que c'est mon address https://github.com/CACAO2016/CACAO2016.git
-2. "team/merge" et choisir le branch que vous venez de telecharger (si vous n'avez pas specifié de nom pour le branch c'est "choose a name...")
-3. si il y a des conflits modifier à la main les fichiers et add to index
-4. commit 
-5. push
+2. Dans la fenetre du fetch il faut cliquer sur le bouton "Add All Branches Spec", et aprés "Finish". Si le fetch est correct vous allez voir une petite fleche à coté du nom de votre projet avec le nombre de commit entrants.
+3. "team/merge" et choisir le branch que vous venez de telecharger (si vous n'avez pas specifié de nom pour le branch c'est "choose a name...")
+4. si il y a des conflits modifier à la main les fichiers et add to index
+5. commit 
+6. push
 
