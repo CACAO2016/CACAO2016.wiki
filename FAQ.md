@@ -28,9 +28,9 @@ R: Je ne vais pas accepter si le probléme de l'exception n'est pas resolu. Je v
 
 R: Quand vous avez une nouvelle version que vous pensez acceptable il faut me notifier avec un commentaire (je ne suis pas notifié de tous changements dans tous le forks).
 
-> Q: Ma pull request est en conflit avec le master.
+> Q: Ma pull request est en conflit avec le repository principale.
 
-R: Les etapes detaillées pour resynchroniser avec le master:
+R: Les etapes detaillées pour resynchroniser avec le repository principale:
 
 1. "team/remote/fetch from..." verifier que c'est mon address https://github.com/CACAO2016/CACAO2016.git
 2. Dans la fenetre du fetch il faut cliquer sur le bouton "Add All Branches Spec", et aprés "Finish". Si le fetch est correct vous allez voir une petite fleche à coté du nom de votre projet avec le nombre de commit entrants.
