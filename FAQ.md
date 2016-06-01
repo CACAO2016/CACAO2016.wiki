@@ -39,3 +39,6 @@ R: Les etapes detaillées pour resynchroniser avec le repository principale:
 5. commit 
 6. push
 
+> Q: Je n'arrive pas à pusher mon code, erreur "not authorized".
+
+R: Dans la perspective “Git”, ouvrez votre repository CACAO2016 -> Remotes -> origin. Click droit sur les deux adresses, "Change Credentials”.
